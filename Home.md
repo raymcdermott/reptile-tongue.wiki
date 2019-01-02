@@ -1,1 +1,1 @@
-Welcome to the reptile-tongue wiki!
+Please checkout the [User Manual](URL_to_wiki)
