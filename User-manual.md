@@ -8,4 +8,4 @@ Check out the [User Guide](User-guide) on how to get the most out of `reptile`
 
 ## Setting it up yourself
 
-Check out the admin pages on how to get `reptile` started and sharing sessions with your friends
+Check out the [Admin Guide](Admin-guide) on how to get `reptile` started and sharing sessions with your friends
