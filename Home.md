@@ -1,1 +1,1 @@
-Please checkout the [User Manual](URL_to_wiki)
+Please checkout the [User Manual](wiki/User-manual)
