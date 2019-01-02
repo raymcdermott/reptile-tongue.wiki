@@ -1,1 +1,1 @@
-[[https://github.com/raymcdermott/reptile-tongue/blob/master/resources/public/images/reptile-logo-yellow-transparent.png|alt=reptile]
+![reptile](https://github.com/raymcdermott/reptile-tongue/blob/master/resources/public/images/reptile-logo-yellow-transparent.png)
